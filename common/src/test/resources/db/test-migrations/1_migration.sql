@@ -1,0 +1,1 @@
+CREATE TABLE migration_test (id BIGINT PRIMARY KEY);
